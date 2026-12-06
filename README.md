@@ -15,11 +15,11 @@ Each notebook is self-contained and runs on its own; none of them depends on ano
 
 ---
 
-## 1. Contents of the ZIP file
+## 1. Contents 
 
 ```
 PUSL3123_Group_18/
-├── README.md                          ← this file
+├── README.md                          
 ├── requirements_Assessment1.txt       ← Python dependencies
 └── Group_18_Set_Exercises/
     ├── Exercise_1/
