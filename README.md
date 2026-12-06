@@ -1,6 +1,6 @@
 # PUSL3123 Assessment 1 – Set Exercises (Group 18)
 
-**Module:** PUSL3123 AI and Machine Learning  **Module leader:** Dr Vivek Singh
+**Module:** PUSL3123 AI and Machine Learning         **Module leader:** Dr Vivek Singh
 
 This submission contains the complete source code for the four set exercises. Each exercise is a separate Jupyter Notebook (`.ipynb`) whose file name starts with its exercise number. All four notebooks classify **CIFAR-10** images with neural networks built in **PyTorch**, and each notebook covers dataset preparation, model implementation, training and evaluation from start to finish.
 
