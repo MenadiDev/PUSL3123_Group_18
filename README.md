@@ -224,9 +224,9 @@ The full analysis and discussion are in the group report (PDF), submitted separa
 
 ## 8. Authors – Group 18
 
-| Name | Student ID | Exercise |
-| --- | --- | --- |
-| Gallage Silva | 10967115 | Exercise 1 – MLP classifier |
-| Vithanavasam Dewnith | 10967070 | Exercise 2 – CNN vs MLP |
-| Pinnagodage Menadi | 10967094 | Exercise 3 – Regularisation |
-| Nethumi Naotunna | 10967097 | Exercise 4 – Width and depth |
+| Name| Exercise |
+| --- |  --- |
+| Gallage Silva | Exercise 1 – MLP classifier |
+| Vithanavasam Dewnith |  Exercise 2 – CNN vs MLP |
+| Pinnagodage Menadi |  Exercise 3 – Regularisation |
+| Nethumi Naotunna |  Exercise 4 – Width and depth |
